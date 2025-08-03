@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My HOBBIES</title>
+    <style>
+        body.dark {
+            color: rgb(159, 101, 210);
+            background: rgb(13, 0, 8);
+        }
+
+        .textEntry {
+            margin-top: 12px;
+            margin-bottom: 15px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <h1>HOBBY - Dancing</h1>
+
+    <p id="story">I love dancing.</p>
+
+    <button onclick="goDark()">Get In The Mood..</button>
+
+    <div class="textEntry">Type your Hobby:<input type="text" id="name"></div>
+
+    <button onclick="typeAndSee()">Ooh! Sounds interesting</button>
+
+    <button onclick="LetMeTellYouAboutDance()">Wanna Know About Dance</button>
+
+    <script>
+        function goDark() {
+            document.body.className = "dark";
+        }
+        function finishTheStory() {
+            document.getElementById("story").innerhtml = "Dance is a rhythmic movement of the body, often accompanied by music, and is a fundamental form of human expression.It can be a performing art, a form of social interaction, or a way to express emotions and tell stories.Dance is found in all cultures and has evolved throughout history, with various forms ranging from classical to folk and contemporary styles.";
+        }
+    </script>
+</body>
+
+</html>
